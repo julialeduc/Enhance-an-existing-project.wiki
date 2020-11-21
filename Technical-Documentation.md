@@ -3,7 +3,7 @@
 <br>
 [How To Install Locally](https://github.com/julialeduc/Enhance-an-existing-project/wiki/How-To-Install-Locally)
 <br>
-How It Works Technically
+[How It Works Technically](https://github.com/julialeduc/Enhance-an-existing-project/wiki/How-It-Works-Technically)
 <br>
 Bugs That Were Fixed
 <br>
