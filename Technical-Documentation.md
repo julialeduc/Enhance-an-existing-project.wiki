@@ -5,7 +5,7 @@
 <br>
 [How It Works Technically](https://github.com/julialeduc/Enhance-an-existing-project/wiki/How-It-Works-Technically)
 <br>
-Bugs That Were Fixed
+[Bugs That Were Fixed](https://github.com/julialeduc/Enhance-an-existing-project/wiki/Bugs-That-Were-Fixed)
 <br>
 Adding Tests
 <br>
