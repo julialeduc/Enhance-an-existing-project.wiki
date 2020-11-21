@@ -1,5 +1,5 @@
 ## Table of Contents
-About The Project
+[About The Project](https://github.com/julialeduc/Enhance-an-existing-project/wiki/Technical-Documentation/)
 <br>
 How To Install Locally
 <br>
