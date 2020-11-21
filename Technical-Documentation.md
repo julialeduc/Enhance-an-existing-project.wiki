@@ -11,5 +11,5 @@
 <br>
 [How To Run Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/How-To-Run-Tests)
 <br>
-[Audit Performance](https://github.com/julialeduc/Enhance-an-existing-project/wiki/Audit Performance)
+[Audit Performance](https://github.com/julialeduc/Enhance-an-existing-project/wiki/Audit-Performance)
 
