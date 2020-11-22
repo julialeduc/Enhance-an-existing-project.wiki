@@ -25,24 +25,29 @@ for (var i = 0; i < 6; i++) {
 was replaced with:
 ```javascript
 Store.prototype.generateId = function (todos) {
-	var newId = "";
-	var charset = "0123456789";
-	for (var i = 0; i < 6; i++) {
-		newId += charset.charAt(Math.floor(Math.random() * charset.length));
-		if(this.isExistent(todos, newId)) {
-			this.generateId();
-		}
-		return newId;
-	}
+    var newId = "";
+    var charset = "0123456789";
+
+    for (var i = 0; i < 6; i++) {
+        newId += charset.charAt(Math.floor(Math.random() * charset.length));
+    }
+
+    if(this.isExistent(todos, newId)) {
+        this.generateId();
+    }
+
+    return newId;
 }
-Store.prototype.isExistent = function (todos, id) {
-	todos.find(function (todo) {
-		if (todo.id == id) {
-			return true;
-		}
-	})
-	return false;
+
+Store.prototype.isExistent = function (todos, newId) {
+    todos.find(function (todo) {
+        if (todo.id == newId) {
+            return true;
+        }
+    })
+    return false;
 }
+
 ```
 
 ***
