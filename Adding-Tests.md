@@ -177,3 +177,7 @@ it('should add a new todo to the model', function () {
      expect(model.remove).toHaveBeenCalledWith(42, jasmine.any(Function));
  });
 ```
+## Test Results
+All tests were successful, as can be seen on the image below.
+<br><br>
+[![Bildschirmfoto-2020-11-22-um-14-40-22.png](https://i.postimg.cc/gjSBSKL8/Bildschirmfoto-2020-11-22-um-14-40-22.png)](https://postimg.cc/dZCBDrBV)
