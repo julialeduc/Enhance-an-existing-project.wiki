@@ -162,6 +162,7 @@ it('should add a new todo to the model', function () {
 });
 ```
 ### 9. Test
+```javascript
  it('should remove an entry from the model', function () {
      // TODO: write test
      var todo = { id: 42, title: 'my todo' }; // Defines a todo
