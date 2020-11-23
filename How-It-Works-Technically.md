@@ -89,6 +89,13 @@ Takes a model and view and acts as the controller between them.
 The Model is hooked up with the **Store function** contained in the `store.js` file, which creates a new client side storage object.
 > Methods:
 
+|                        find                        	|                   findAll                   	|                 save                	|                        remove                       	|                  drop                  	|                         generateId                         	|
+|:--------------------------------------------------:	|:-------------------------------------------:	|:-----------------------------------:	|:---------------------------------------------------:	|:--------------------------------------:	|:----------------------------------------------------------:	|
+| Finds items based on a query given as a JS object. 	| Will retrieve all data from the collection. 	| Will save the given data to the DB. 	| Will remove an item from the Store based on its ID. 	| Will drop all storage and start fresh. 	| Will generate a random id and make sure that it is unique. 	|
+|                                                    	|                                             	|                                     	|                                                     	|                                        	|                                                            	|
+
+***
+
 ### App
 The Todo function inside the `app.js`file creates an **instance of the program** (_store_, _model_, _template_, _view_, _controller_) during its own instantiation.
 ### Helper
