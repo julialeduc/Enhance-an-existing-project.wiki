@@ -54,14 +54,11 @@ Sets up a brand new To-do List.
 
 ### model.js
 Creates a new model instance and hooks up the storage.
-> Methods:
-
-|           create          	|                  read                 	|      update      	|             remove            	|            removeAll           	|           getCount           	|
-|:-------------------------:	|:-------------------------------------:	|:----------------:	|:-----------------------------:	|:------------------------------:	|:----------------------------:	|
-| Creates a new todo model. 	| Finds and returns a model in storage. 	| Updates a model. 	| Removes a model from storage. 	| Removes all data from storage. 	| Returns a count of all todos 	|
-
-> Parameters:
+<br><br>
+**Methods:**
 ### create
+* Creates a new todo model.<br><br>
+**Parameters:**
 ```javascript
 @param {String} [title] //The title of the task
 ```
@@ -69,6 +66,8 @@ Creates a new model instance and hooks up the storage.
 @param {function} [callback] //The callback to fire after the model is created
 ```
 ### read
+* Finds and returns a model in storage. If no query is given it'll simply return everything. If you pass in a string or number it'll look that up as the ID of the model to find. Lastly, you can pass it an object to match against.
+**Parameters:**
 ```javascript
 @param {String|Number|Object} [query] //A query to match models against
 ```
@@ -76,6 +75,7 @@ Creates a new model instance and hooks up the storage.
 @param {function} [callback] //The callback to fire after the model is found
 ```
 ### update
+**Parameters:**
 ```javascript
 @param {Number} id //The id of the model to update
 ```
@@ -86,6 +86,7 @@ Creates a new model instance and hooks up the storage.
 @param {function} callback //The callback to fire when the update is complete.
 ```
 ### remove
+**Parameters:**
 ```javascript
 @param {Number} id //The ID of the model to remove
 ```
@@ -93,10 +94,12 @@ Creates a new model instance and hooks up the storage.
 @param {function} callback //The callback to fire when the removal is complete.
 ```
 ### removeAll
+**Parameters:**
 ```javascript
 @param {function} callback //The callback to fire when the storage is wiped.
 ```
 ### getCount
+**Parameters:**
 ```javascript
 @param {function} callback //The callback to fire when the storage is wiped.
 ```
