@@ -19,6 +19,9 @@ The MVC-Model has several advantages. Since the presentation of the data and the
 * it easier for multiple developers to collaborate and work together.
 * it easier to update the application.
 * it easier to debug.
+
+***
+
 ## To-List App's MVC Architecture
 ### Model
 In the To-Do List application, the **Model function**, contained in the `model.js` file, represents the **Model of the application**. It defines the methods for creating, updating and deleting tasks. 
