@@ -103,5 +103,5 @@ The `helpers.js` file declares a set of **global recurring helper functions for 
 
 | Get element(s) by CSS selector 	| addEventListener wrapper 	| Attach a handler to event for all elements that match the selector 	| Find the element's parent with the given tag name 	| Allow for looping on nodes by chaining 	|
 |:------------------------------:	|:------------------------:	|:------------------------------------------------------------------:	|:-------------------------------------------------:	|:--------------------------------------:	|
-|              code              	|           code           	|                                code                                	|                        code                       	|                  code                  	|
-|                                	|                          	|                                                                    	|                                                   	|                                        	|
+|     window.qs & window.qsa     	|        window.$on        	|                          window.$delegate                          	|                   window.$parent                  	|       NodeList.prototype.forEach       	|
+|                                	|                          	|                                                                    	|                                                   	|                                        	|                                               	|                                        	|
