@@ -44,10 +44,20 @@ Defines common CSS styles.
 ### app.js
 Sets up a brand new To-do List.
 ### model.js
-Creates a new model instance and hooks up the storage
-|      create      |      read       |     update      |      remove     |    removeAll    |    getCount     | 
-| :-----------| :-------: | --------: | --------: | --------: | --------: |
-| Creates a new todo model. | Finds and returns a model in storage.  | Updates a model || Removes a model from storage || Removes a model from storage | Removes all data from storage | Returns a count of all todos |
+Creates a new model instance and hooks up the storage.
+> Methods:
+
+|           create          	|                  read                 	|      update      	|             remove            	|            removeAll           	|           getCount           	|
+|:-------------------------:	|:-------------------------------------:	|:----------------:	|:-----------------------------:	|:------------------------------:	|:----------------------------:	|
+| Creates a new todo model. 	| Finds and returns a model in storage. 	| Updates a model. 	| Removes a model from storage. 	| Removes all data from storage. 	| Returns a count of all todos 	|
+### view.js
+> Methods:
+### controller.js
+Takes a model and view and acts as the controller between them.
+> Methods:
+|             setView             	|                        showAll                        	|         showActive        	|         showCompleted        	|                       addItem                      	|             editItem            	|
+|:-------------------------------:	|:-----------------------------------------------------:	|:-------------------------:	|:----------------------------:	|:--------------------------------------------------:	|:-------------------------------:	|
+| Loads and initialises the view. 	| Will get all items and display them in the todo-list. 	| Renders all active tasks. 	| Renders all completed tasks. 	| An event to fire whenever you want to add an item. 	| Triggers the item editing mode. 	|
 ### Store.js
 The Model is hooked up with the **Store function** contained in the `store.js` file, which acts as a **database** or sample data storage solution. The data however is not stored in a real database but in the **local storage** of the browser.
 ### App
