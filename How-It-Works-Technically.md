@@ -59,8 +59,47 @@ Creates a new model instance and hooks up the storage.
 |           create          	|                  read                 	|      update      	|             remove            	|            removeAll           	|           getCount           	|
 |:-------------------------:	|:-------------------------------------:	|:----------------:	|:-----------------------------:	|:------------------------------:	|:----------------------------:	|
 | Creates a new todo model. 	| Finds and returns a model in storage. 	| Updates a model. 	| Removes a model from storage. 	| Removes all data from storage. 	| Returns a count of all todos 	|
-|                                              	|                                	|                                                                                    	|                                                           	|                                                                     	|                                                                      	|
 
+> Parameters:
+### create
+```javascript
+@param {String} [title] //The title of the task
+```
+```javascript
+@param {function} [callback] //The callback to fire after the model is created
+```
+### read
+```javascript
+@param {String|Number|Object} [query] //A query to match models against
+```
+```javascript
+@param {function} [callback] //The callback to fire after the model is found
+```
+### update
+```javascript
+@param {Number} id //The id of the model to update
+```
+```javascript
+@param {Object} data //The properties to update and their new value
+```
+```javascript
+@param {function} callback //The callback to fire when the update is complete.
+```
+### remove
+```javascript
+@param {Number} id //The ID of the model to remove
+```
+```javascript
+@param {function} callback //The callback to fire when the removal is complete.
+```
+### removeAll
+```javascript
+@param {function} callback //The callback to fire when the storage is wiped.
+```
+### getCount
+```javascript
+@param {function} callback //The callback to fire when the storage is wiped.
+```
 ***
 
 ### view.js
