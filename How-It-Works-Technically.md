@@ -19,5 +19,16 @@ The MVC-Model has several advantages. Since the presentation of the data and the
 * it easier for multiple developers to collaborate and work together.
 * it easier to update the application.
 * it easier to debug.
-## MVC-Model for the To-List App
-In the To-Do List application, the **Model function**, contained in the `model.js` file, represents the **model of the application**. It defines the methods for creating and updating tasks in memory, thanks to the **Store function** contained in the `store.js` file, which acts as a **database**.
+## To-List App's MVC Architecture
+### Model
+In the To-Do List application, the **Model function**, contained in the `model.js` file, represents the **Model of the application**. It defines the methods for creating, updating and deleting tasks. 
+### Storage
+The Model is hooked up with the **Store function** contained in the `store.js` file, which acts as a **database**. The data however is not stored in a real database but in the **local storage** of the browser.
+### View
+The **View function** that is contained in the `view.js` file represents the **View of the application**. It listens for different events on the page and „updates“ the appearance of the app, thanks to the **Template function** that is contained in the `template.js` file.
+### Controller
+The **Controller function**, contained in the `controller.js` file acts as the **middleman** between the model, template and view. It **handles the events** that occur on the page in order to **give instructions** to the model and template and in return asks the view to update the presentation of the page.
+### App
+The Todo function inside the `app.js`file generates an **instance of each** of the functions (_store_, _model_, _template_, _view_, _controller_) during its own instantiation.
+### Helper
+The `helpers.js` file declares a set of **global recurring methods**, such as `$qsa` for selecting elements.
