@@ -55,6 +55,7 @@ Creates a new model instance and hooks up the storage.
 ### controller.js
 Takes a model and view and acts as the controller between them.
 > Methods:
+
 |             setView             	|                        showAll                        	|         showActive        	|         showCompleted        	|                       addItem                      	|             editItem            	|
 |:-------------------------------:	|:-----------------------------------------------------:	|:-------------------------:	|:----------------------------:	|:--------------------------------------------------:	|:-------------------------------:	|
 | Loads and initialises the view. 	| Will get all items and display them in the todo-list. 	| Renders all active tasks. 	| Renders all completed tasks. 	| An event to fire whenever you want to add an item. 	| Triggers the item editing mode. 	|
