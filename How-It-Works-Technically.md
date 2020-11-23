@@ -24,14 +24,31 @@ The MVC-Model has several advantages. Since the presentation of the data and the
 
 ## To-List App's MVC Architecture
 ### Model
-In the To-Do List application, the **Model function**, contained in the `model.js` file, represents the **Model of the application**. It defines the methods for creating, updating and deleting tasks. 
-### Storage
-The Model is hooked up with the **Store function** contained in the `store.js` file, which acts as a **database**. The data however is not stored in a real database but in the **local storage** of the browser.
+In the To-Do List application, the **Model function**, contained in the `model.js` file, represents the **Model of the application**. It is responsible for managing the data of the application and receives user input from the Controller. It is responsible for all methods that manage the data(CRUD = creating, reading, updating and deleting tasks. It uses local storage to save the tasks.
 ### View
-The **View function** that is contained in the `view.js` file represents the **View of the application**. It listens for different events on the page and „updates“ the appearance of the app, thanks to the **Template function** that is contained in the `template.js` file.
+The **View function** that is contained in the `view.js` file represents the **View of the application**. It defines methods for displaying/presenting the data. For example it renders the corresponding routes in order to display „all“, „active“ or „completed“ tasks.
 ### Controller
-The **Controller function**, contained in the `controller.js` file acts as the **middleman** between the model, template and view. It **handles the events** that occur on the page in order to **give instructions** to the model and template and in return asks the view to update the presentation of the page.
+The **Controller function**, contained in the `controller.js` file defines all user action listeners and acts as the **middleman** connecting View interactions with Model operations. It *handles all events** that occur on the page and **gives instructions** to the model and view to update the presentation of the page.
+
+***
+# Files & their Methods
+##HTML
+### index.html
+Is the To-do List application entry point.
+##CSS
+### index.css
+Defines the CSS styles for the To-do List application.
+### base.css
+Defines common CSS styles.
+##Javascript
+### app.js
+Sets up a brand new To-do List.
+|    create    |    read    |    update    |    remove    |    removeAll    |    getCount    | 
+| :-----------| :-------: | --------: | --------: | --------: | --------: |
+| Cell Contents | More Stuff | And Again |
+### Store.js
+The Model is hooked up with the **Store function** contained in the `store.js` file, which acts as a **database** or sample data storage solution. The data however is not stored in a real database but in the **local storage** of the browser.
 ### App
-The Todo function inside the `app.js`file generates an **instance of each** of the functions (_store_, _model_, _template_, _view_, _controller_) during its own instantiation.
+The Todo function inside the `app.js`file creates an **instance of the program** (_store_, _model_, _template_, _view_, _controller_) during its own instantiation.
 ### Helper
-The `helpers.js` file declares a set of **global recurring methods**, such as `$qsa` for selecting elements.
+The `helpers.js` file declares a set of **global recurring helper functions for DOM elements**, such as `$qsa` for selecting elements.
