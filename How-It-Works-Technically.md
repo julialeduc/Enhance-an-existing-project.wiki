@@ -9,9 +9,9 @@ The View carries the presentation logic and is concerned with how to present the
 ### Controller
 The Controller responds to user input and handles the request flow. It is the middleman between the Model and the View, meaning that it performs interactions on them. 
 > The Controller never has to worry about how to handle the data that it receives and sends. It only needs to tell the model what to do and what to respond based on what the model returns.
-[![MVC-model.png](https://i.postimg.cc/yd327MMj/MVC-model.png)](https://postimg.cc/JDmpq24H)
 ### The Cycle
 The MVC pattern runs in a cycle. The user interacts with the components of the View that are available to him. This triggers the creation of events that are sent to the controller. The controller receives this user input, optionally validates it and then passes the input to the model. The Model will then handle the data logic of this request and send its response(data) back to the Controller. The Controller then needs to interact with the View in order to render the data to the user. The View will send its final presentation back to the Controller. The Controller will then handle sending the presentation from the View back to the user.
+[![MVC-model.png](https://i.postimg.cc/yd327MMj/MVC-model.png)](https://postimg.cc/JDmpq24H)
 ### Advantage
 The MVC-Model has several advantages. Since the presentation of the data and the logic of data are completely separated, it makes:
 * the development of the application become faster.
