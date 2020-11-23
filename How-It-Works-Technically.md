@@ -31,29 +31,30 @@ The **View function** that is contained in the `view.js` file represents the **V
 The **Controller function**, contained in the `controller.js` file defines all user action listeners and acts as the **middleman** connecting View interactions with Model operations. It *handles all events** that occur on the page and **gives instructions** to the model and view to update the presentation of the page.
 
 ***
-# Files & their Methods
-## HTML
-### index.html
+# HTML
+## index.html
 Is the To-do List application entry point.
 
 ***
 
-## CSS
-### index.css
+# CSS
+## index.css
 Defines the CSS styles for the To-do List application.
-### base.css
+## base.css
 Defines common CSS styles.
 
 ***
 
-## Javascript
-### app.js
+# Javascript
+## app.js
 Sets up a brand new To-do List.
 
 ***
 
 ## model.js
 Creates a new model instance and hooks up the storage.
+
+***
 
 ### create
 * Creates a new todo model.
@@ -64,16 +65,23 @@ Creates a new model instance and hooks up the storage.
 ```javascript
 @param {function} [callback] //The callback to fire after the model is created
 ```
+
+***
+
 ### read
 * Finds and returns a model in storage. If no query is given it'll simply return everything. If you pass in a string or number it'll look that up as the ID of the model to find. Lastly, you can pass it an object to match against.
-####Parameters:
+#### Parameters:
 ```javascript
 @param {String|Number|Object} [query] //A query to match models against
 ```
 ```javascript
 @param {function} [callback] //The callback to fire after the model is found
 ```
+
+***
+
 ### update
+* Updates a model by giving it an ID, data to update, and a callback to fire when the update is complete.
 #### Parameters:
 ```javascript
 @param {Number} id //The id of the model to update
@@ -84,7 +92,11 @@ Creates a new model instance and hooks up the storage.
 ```javascript
 @param {function} callback //The callback to fire when the update is complete.
 ```
+
+***
+
 ### remove
+* Removes a model from storage
 #### Parameters:
 ```javascript
 @param {Number} id //The ID of the model to remove
@@ -92,12 +104,20 @@ Creates a new model instance and hooks up the storage.
 ```javascript
 @param {function} callback //The callback to fire when the removal is complete.
 ```
+
+***
+
 ### removeAll
+* Will remove all data from storage.
 #### Parameters:
 ```javascript
 @param {function} callback //The callback to fire when the storage is wiped.
 ```
+
+***
+
 ### getCount
+* Returns a count of all todos.
 #### Parameters:
 ```javascript
 @param {function} callback //The callback to fire when the storage is wiped.
