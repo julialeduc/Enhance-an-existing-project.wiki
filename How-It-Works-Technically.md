@@ -12,7 +12,8 @@ The Controller responds to user input and handles the request flow. It is the mi
 ### The Cycle
 The MVC pattern runs in a cycle. The user interacts with the components of the View that are available to him. This triggers the creation of events that are sent to the controller. The controller receives this user input, optionally validates it and then passes the input to the model. The Model will then handle the data logic of this request and send its response(data) back to the Controller. The Controller then needs to interact with the View in order to render the data to the user. The View will send its final presentation back to the Controller. The Controller will then handle sending the presentation from the View back to the user.
 ### Advantage
-The MVC-Model has several advantages. It makes the development of the application become faster.
-Easy for multiple developers to collaborate and work together.
-Easier to Update the application.
-Easier to Debug as we have multiple levels properly written in the application.
+The MVC-Model has several advantages. Since the presentation of the data and the logic of data are completely separated, it makes:
+* the development of the application become faster.
+* it easier for multiple developers to collaborate and work together.
+* it easier to update the application.
+* it easier to debug.
