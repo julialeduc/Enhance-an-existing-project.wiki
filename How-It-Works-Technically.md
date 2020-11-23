@@ -96,7 +96,12 @@ The Model is hooked up with the **Store function** contained in the `store.js` f
 
 ***
 
-### App
-The Todo function inside the `app.js`file creates an **instance of the program** (_store_, _model_, _template_, _view_, _controller_) during its own instantiation.
+
 ### Helper
 The `helpers.js` file declares a set of **global recurring helper functions for DOM elements**, such as `$qsa` for selecting elements.
+> Functions:
+
+| Get element(s) by CSS selector 	| addEventListener wrapper 	| Attach a handler to event for all elements that match the selector 	| Find the element's parent with the given tag name 	| Allow for looping on nodes by chaining 	|
+|:------------------------------:	|:------------------------:	|:------------------------------------------------------------------:	|:-------------------------------------------------:	|:--------------------------------------:	|
+|              code              	|           code           	|                                code                                	|                        code                       	|                  code                  	|
+|                                	|                          	|                                                                    	|                                                   	|                                        	|
