@@ -32,7 +32,7 @@ The **Controller function**, contained in the `controller.js` file defines all u
 
 ***
 # Files & their Methods
-##HTML
+## HTML
 ### index.html
 Is the To-do List application entry point.
 ##CSS
@@ -40,12 +40,14 @@ Is the To-do List application entry point.
 Defines the CSS styles for the To-do List application.
 ### base.css
 Defines common CSS styles.
-##Javascript
+## Javascript
 ### app.js
 Sets up a brand new To-do List.
-|    create    |    read    |    update    |    remove    |    removeAll    |    getCount    | 
+### model.js
+Creates a new model instance and hooks up the storage
+|      create      |      read       |     update      |      remove     |    removeAll    |    getCount     | 
 | :-----------| :-------: | --------: | --------: | --------: | --------: |
-| Cell Contents | More Stuff | And Again |
+| Creates a new todo model. | Finds and returns a model in storage.  | Updates a model || Removes a model from storage || Removes a model from storage | Removes all data from storage | Returns a count of all todos |
 ### Store.js
 The Model is hooked up with the **Store function** contained in the `store.js` file, which acts as a **database** or sample data storage solution. The data however is not stored in a real database but in the **local storage** of the browser.
 ### App
