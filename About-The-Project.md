@@ -10,4 +10,10 @@ To-Do List App is a practical task management application, which helps people or
 <br><br>
 **4.** **`Change the state of all tasks`** by clicking on the _**arrow pointing downwards**_ to the left of the „_What needs to be done_?“ panel. You can **toggle** the state between active and completed as may times as you like.
 <br><br>
-**5.** **`Check how many tasks still need to be completed`** by locating the **bottom left corner** of the content panel. Here you will get an overview of how many tasks are still marked as active. 
+**5.** **`Check how many tasks are still to be completed`** by locating the **bottom left corner of the tool bar**. Here you will get an overview of how many tasks are still marked as active. 
+<br><br>
+**6.** **`Filter your tasks according to their state`** by locating the **center of the tool bar**. Here you can select „**_All_**“, „**_Active_**“ or „**_Completed_**“ based on the state of tasks you would like to filter for.
+<br><br>
+**7.** **`Delete a task`** by locating the task you would like to remove and **hovering over it**. An „**_X_**“ **icon** will appear to the right of the task. **Click** on the „X“ icon in order to delete it.
+<br><br>
+**8.** **`Delete all completed tasks`** by clicking on the „**_Clear completed_**“ **panel** in the **bottom right corner** of the tool bar.
