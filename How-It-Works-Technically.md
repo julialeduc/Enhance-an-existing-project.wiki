@@ -52,13 +52,12 @@ Sets up a brand new To-do List.
 
 ***
 
-### model.js
+## model.js
 Creates a new model instance and hooks up the storage.
-<br><br>
-**Methods:**
+
 ### create
-* Creates a new todo model.<br><br>
-**Parameters:**
+* Creates a new todo model.
+#### Parameters:
 ```javascript
 @param {String} [title] //The title of the task
 ```
@@ -67,7 +66,7 @@ Creates a new model instance and hooks up the storage.
 ```
 ### read
 * Finds and returns a model in storage. If no query is given it'll simply return everything. If you pass in a string or number it'll look that up as the ID of the model to find. Lastly, you can pass it an object to match against.
-**Parameters:**
+####Parameters:
 ```javascript
 @param {String|Number|Object} [query] //A query to match models against
 ```
@@ -75,7 +74,7 @@ Creates a new model instance and hooks up the storage.
 @param {function} [callback] //The callback to fire after the model is found
 ```
 ### update
-**Parameters:**
+#### Parameters:
 ```javascript
 @param {Number} id //The id of the model to update
 ```
@@ -86,7 +85,7 @@ Creates a new model instance and hooks up the storage.
 @param {function} callback //The callback to fire when the update is complete.
 ```
 ### remove
-**Parameters:**
+#### Parameters:
 ```javascript
 @param {Number} id //The ID of the model to remove
 ```
@@ -94,12 +93,12 @@ Creates a new model instance and hooks up the storage.
 @param {function} callback //The callback to fire when the removal is complete.
 ```
 ### removeAll
-**Parameters:**
+#### Parameters:
 ```javascript
 @param {function} callback //The callback to fire when the storage is wiped.
 ```
 ### getCount
-**Parameters:**
+#### Parameters:
 ```javascript
 @param {function} callback //The callback to fire when the storage is wiped.
 ```
@@ -110,22 +109,77 @@ Creates a new model instance and hooks up the storage.
 
 ***
 
-### controller.js
+## controller.js
 Takes a model and view and acts as the controller between them.
-> Methods:
 
-|             setView             	|                        showAll                        	|         showActive        	|         showCompleted        	|                       addItem                      	|             editItem            	|
-|:-------------------------------:	|:-----------------------------------------------------:	|:-------------------------:	|:----------------------------:	|:--------------------------------------------------:	|:-------------------------------:	|
-| Loads and initialises the view. 	| Will get all items and display them in the todo-list. 	| Renders all active tasks. 	| Renders all completed tasks. 	| An event to fire whenever you want to add an item. 	| Triggers the item editing mode. 	|
-|                                              	|                                	|                                                                                    	|                                                           	|                                                                     	|                                                                      	|
+### setView 
+* Loads and initialises the view
+#### Parameters:
+```javascript
+@param {String} '' | 'active' | 'completed'
+```
+### showAll
+* An event to fire on load. Will get all items and display them in the to-do list.
+#### Parameters:
+```javascript
 
-***
+```
+### showActive
+* Renders all active tasks
 
-|                 editItemSave                 	|         editItemCancel         	|                                     removeItem                                     	|                    removeCompletedItems                   	|                            toggleComplete                           	|                               toggleAll                              	|
-|:--------------------------------------------:	|:------------------------------:	|:----------------------------------------------------------------------------------:	|:---------------------------------------------------------:	|:-------------------------------------------------------------------:	|:--------------------------------------------------------------------:	|
-| Finishes the item editing mode successfully. 	| Cancels the item editing mode. 	| Finds the DOM element matching that ID and remove it from the DOM and the storage. 	| Will remove all completed items from the DOM and storage. 	| Will update the item      in storage based on the checkbox's state. 	| Will toggle all checkboxes' on/off state and completeness of models. 	|
-|                                              	|                                	|                                                                                    	|                                                           	|                                                                     	|                                                                      	|
-***
+### showCompleted
+* Renders all completed tasks
+
+### addItem
+* An event to fire whenever you want to add an item. Simply pass in the event object and it'll handle the DOM insertion and saving of the new item.
+
+### editItem
+* Triggers the item editing mode.
+
+### editItemSave
+* Finishes the item editing mode successfully.
+
+### editItemCancel
+* Cancels the item editing mode.
+
+### removeItem
+* By giving it an ID it'll find the DOM element matching that ID, remove it from the DOM and also remove it from storage.
+#### Parameters:
+```javascript
+@param {Number} id //The ID of the item to remove from the DOM and
+```
+### removeCompletedItems 
+* Will remove all completed items from the DOM and storage.
+
+### toggleComplete
+* Give it an ID of a model and a checkbox and it will update the item in storage based on the checkbox's state.
+#### Parameters:
+```javascript
+@param {Number} id //The ID of the element to complete or uncomplete.
+```
+```javascript
+@param {Object} checkbox //The checkbox to check the state of complete or not.
+```
+```javascript
+@param {boolean|undefined} silent //Prevent re-filtering the todo items
+```
+
+### toggleAll 
+* Will toggle ALL checkboxes' on/off state and completeness of models. Just pass in the event object.
+
+### _updateCount
+* Updates the pieces of the page which change depending on the remaining number of todos.
+
+### _filter
+* Re-filters the todo items, based on the active route.
+#### Parameters:
+```javascript
+@param {boolean|undefined} force  //forces a re-painting of todo items.
+```
+### _updateFilterState
+* Simply updates the filter nav's selected states
+
+
 
 ### Store.js
 The Model is hooked up with the **Store function** contained in the `store.js` file, which creates a new client side storage object.
