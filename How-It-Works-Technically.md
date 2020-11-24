@@ -237,13 +237,13 @@ The Model is hooked up with the **Store function** contained in the `store.js` f
       @param {Number} id //The ID of the item you want to remove
       ```
       ```javascript
-      @param {function} callback The callback to fire after saving
+      @param {function} callback //The callback to fire after saving
       ```
   * #### <ins> drop </ins>
     Will drop all storage and start fresh
     * ##### Parameters:
       ```javascript
-      @param {function} callback The callback to fire after dropping the data
+      @param {function} callback //The callback to fire after dropping the data
       ```
 ### Helper
 The `helpers.js` file declares a set of **global recurring helper functions for DOM elements**, such as `$qsa` for selecting elements.
