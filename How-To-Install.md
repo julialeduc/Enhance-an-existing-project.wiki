@@ -1,4 +1,9 @@
-## Download the repository as a ZIP file
+# Check out the revised To-Do List App here:
+[https://keen-kilby-978c4a.netlify.app/](https://keen-kilby-978c4a.netlify.app/)
+
+***
+
+# Download the repository as a ZIP file
 
 ### 1. Navigate to the Enhance-an-Existing-Project Code panel.
 [https://github.com/julialeduc/Enhance-an-existing-project](https://github.com/julialeduc/Enhance-an-existing-project)
@@ -15,7 +20,7 @@
 ### 4. To start the To-do List app: Unzip and open the index.html file by double clicking on it.
 ***
 
-## Clone the repository using Terminal
+# Clone the repository using Terminal
 
 ### 1. Navigate to the Enhance-an-Existing-Project Code panel.
 [https://github.com/julialeduc/Enhance-an-existing-project](https://github.com/julialeduc/Enhance-an-existing-project)
