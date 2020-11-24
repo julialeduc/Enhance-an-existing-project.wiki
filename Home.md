@@ -9,7 +9,7 @@
 <br>
 [5. Adding Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/5.-Adding-Tests)
 <br>
-[6. How To Run Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/How-To-Run-Tests)
+[6. How To Run Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/6.-How-To-Run-Tests)
 <br>
 [7. Audit Performance](https://github.com/julialeduc/Enhance-an-existing-project/wiki/Audit-Performance)
 
