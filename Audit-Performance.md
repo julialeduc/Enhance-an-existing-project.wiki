@@ -198,12 +198,12 @@ The overall performance score is 85%.
 
 | Advantages                              | Disadvantages             |
 |-----------------------------------------|---------------------------|
-| + Fast Loading and Operating            | - Local Storage Only      |
+| + Fast Loading &   Operating            | - Local Storage Only      |
 | + Low Memory Consumption                | - Limited Functionalities |
-| + Basic functionality & Easy To Use     |                           |
-| + Low Data transfer                     |                           |
+| + Basic Functionalites & Easy To Use    |                           |
+| + Low Data Transfer                     |                           |
 | + Clean, Readable & Well Commented Code |                           |
-| + MVC-model (Maintainable Code)         |                           |
+| + MVC-Model (Maintainable Code)         |                           |
 | + Minimalistic Design                   |                           |
 
 
