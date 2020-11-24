@@ -192,5 +192,27 @@ The overall performance score is 85%.
 | Largest Contentful Paint |      1.5 s     |      2.1 s     |
 |  Cumulative Layout Shift |      0.015     |      0.433     |
 
-## Advantages 
+## Advantages & Diasadvantages
 
+   ### To-do List App:
+
+| Advantages                              | Disadvantages             |
+|-----------------------------------------|---------------------------|
+| + Fast Loading and Operating            | - Local Storage Only      |
+| + Low Memory Consumption                | - Limited Functionalities |
+| + Basic functionality & Easy To Use     |                           |
+| + Low Data transfer                     |                           |
+| + Clean, Readable & Well Commented Code |                           |
+| + MVC-model (Maintainable Code)         |                           |
+| + Minimalistic Design                   |                           |
+
+
+  ### Todolistme App:
+
+| Advantages                                  | Disadvantages                                            |
+|---------------------------------------------|----------------------------------------------------------|
+| + Plenty Additional Functionalities         | - Slow Loading Time                                      |
+| + Data Can Be Saved Remotely (Registration) | - High Memory Consumption                                |
+|                                             | - Multiple Third Party Script Requests                   |
+|                                             | - Google Ads Delay Loading Time & Increase Data Transfer |
+|                                             | - Code unorganized & not maintainable                    |
