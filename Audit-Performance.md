@@ -57,36 +57,37 @@ The Performance Metrics include 6 different metrics capturing some aspect of pag
 [![competitor-taskcompleted.png](https://i.postimg.cc/xjhT2Vbm/competitor-taskcompleted.png)](https://postimg.cc/vD7drjh8)
 ## Performance Concerns
 
-The main thread (where a browser processes user events and paints) is being kept busy for longer than 4 seconds by multiple tasks. For Example the Script Evaluation Loading Time alone exceeds the 4 second mark. This may lead to the web page not responding to user interactions, which negatively impacts the overall user experience.
+* The main thread (where a browser processes user events and paints) is being kept busy for longer than 4 seconds by multiple tasks. For Example the Script Evaluation Loading Time alone exceeds the 4 second mark. This may lead to the web page not responding to user interactions, which negatively impacts the overall user experience.
 
-Use of Third-party code, such as the jQuery CDN, additionally significantly impacts the load performance, blocking the main thread for more than 4 ms.
+* Use of Third-party code, such as the jQuery CDN, additionally significantly impacts the load performance, blocking the main thread for more than 4 ms.
 
-External scripts, such as page adds, are being dynamically injected via `document.write()`  which also delays the page load time by tens of seconds.
+* External scripts, such as page adds, are being dynamically injected via `document.write()`  which also delays the page load time by tens of seconds.
 
-A variety of images does not have an explicit width and height defined, which causes layout shifts (occurs any time a visible element changes its position from one rendered frame to the next) and thus negatively affects the Cumulative Layout Shift Metric.
+* A variety of images does not have an explicit width and height defined, which causes layout shifts (occurs any time a visible element changes its position from one rendered frame to the next) and thus negatively affects the Cumulative Layout Shift Metric.
 
-Multiple Javascript files, mainly external scripts, take a long time to execute. The external script `widgets.js` alone takes more than 5ms to be executed, evaluated, and parsed. The overall Javascript execution time is 7.9s, and significantly slows down the page performance.
+* Multiple Javascript files, mainly external scripts, take a long time to execute. The external script `widgets.js` alone takes more than 5ms to be executed, evaluated, and parsed. The overall Javascript execution time is 7.9s, and significantly slows down the page performance.
 
-Multiple Static Assets, such as images, are not being cached at all,  which slows down the page load time on repeat visits.
+* Multiple Static Assets, such as images, are not being cached at all,  which slows down the page load time on repeat visits.
 
-The application does not use HTTPS. All sites should be protected with HTTPS, even ones that don't handle sensitive data. HTTPS prevents intruders from tampering with or passively listening in on the communications between the app and its users.
+* The application does not use HTTPS. All sites should be protected with HTTPS, even ones that don't handle sensitive data. HTTPS prevents intruders from tampering with or passively listening in on the communications between the app and its users.
 
 ## Opportunities
 
-Consider removing Third Party Code if it doesn't add clear value to the site.
-Consider self-hosting the script if the third-party server is slow. Move critical code to an inline script and load non-critical code (Third Party Code) using the async or defer attribute to avoid document parsing being blocked.
+* Consider removing Third Party Code if it doesn't add clear value to the site or self-hosting the script if the third-party server is slow.
+ 
+* Move critical code to an inline script and load non-critical code (Third Party Code) using the async or defer attribute to avoid document parsing being blocked.
 
-Consider removing all uses of document.write() in the code and try using asynchronous loading instead.
+* Consider removing all uses of document.write() in the code and try using asynchronous loading instead.
 
-Consider including width and height size attributes on all images. Alternatively, reserve the required space with CSS aspect ratio boxes. This approach ensures that the browser can allocate the correct amount of space in the document while the image is loading.
+* Consider including width and height size attributes on all images. Alternatively, reserve the required space with CSS aspect ratio boxes. This approach ensures that the browser can allocate the correct amount of space in the document while the image is loading.
 
-Consider minifying all JavaScript/jQuery files in order to reduce JavaScript execution time.
+* Consider minifying all JavaScript/jQuery files in order to reduce JavaScript execution time.
 
-Consider enabling HTTPS and using HTTP/2 over HTTP/1.1.
+* Consider enabling HTTPS and using HTTP/2 over HTTP/1.1.
 
-Consider resolving all Browser problems logged to the console.
+* Consider resolving all Browser problems logged to the console.
 
-Consider enabling HTTP caching to speed up the page load time on repeat visits.
+* Consider enabling HTTP caching to speed up the page load time on repeat visits.
 
 # [To-do List App](https://keen-kilby-978c4a.netlify.app/) - Audit Report
 
