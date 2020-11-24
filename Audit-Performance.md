@@ -52,6 +52,8 @@ Multiple Javascript files, mainly external scripts, take a long time to execute.
 
 Multiple Static Assets, such as images, are not being cached at all,  which slows down the page load time on repeat visits.
 
+The application does not use HTTPS. All sites should be protected with HTTPS, even ones that don't handle sensitive data. HTTPS prevents intruders from tampering with or passively listening in on the communications between the app and its users.
+
 ## Opportunities
 
 Consider removing Third Party Code if it doesn't add clear value to the site.
@@ -62,3 +64,9 @@ Consider removing all uses of document.write() in the code and try using asyn
 Consider including width and height size attributes on all images. Alternatively, reserve the required space with CSS aspect ratio boxes. This approach ensures that the browser can allocate the correct amount of space in the document while the image is loading.
 
 Consider minifying all JavaScript/jQuery files in order to reduce JavaScript execution time.
+
+Consider enabling HTTPS and using HTTP/2 over HTTP/1.1.
+
+Consider resolving all Browser problems logged to the console.
+
+Consider enabling HTTP caching to speed up the page load time on repeat visits.
