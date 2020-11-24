@@ -117,8 +117,19 @@ Creates a new model instance and hooks up the storage.
       ```
 
 ### view.js
-> Methods:
+View that abstracts away the browser's DOM completely. 
 
+* It has two simple entry points:
+
+    * ##### Takes a todo application event and registers the handler
+      ```javascript
+      bind(eventName, handler)
+      ```
+
+    * ##### Renders the given command with the options
+      ```javascript
+      render(command, parameterObject)
+      ```
 
 ### controller.js
 Takes a model and view and acts as the controller between them.
