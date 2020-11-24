@@ -1,4 +1,53 @@
-This audit report  identifies  problems that (might) affect the website’s performance and provides suggestions for a better performance and overall user experience.
+This audit performance will allow us to identify the common problems that (might) affect the todolistme.net website’s performance and thus to formulate recommendations applicable to our application for its future developments.
 
-## [todolistme.net](http://todolistme.net/) - Audit Report
+# [todolistme.net](http://todolistme.net/) - Audit Report
 
+[![todolistmeapp.png](https://i.postimg.cc/VNGJWRcj/todolistmeapp.png)](https://postimg.cc/gwhcY3jJ)
+
+todolistme.net is hardly comparable to our to-do list application, since the scope of functionality differs from one application to another. Our to-do list application is a basic application that consists of a single list of tasks to be managed, while todolistme.net in addition offers the following functionalities:
+ 
+* registration
+* synchronizing lists
+* printing lists
+* managing multiple lists
+* sorting tasks (for example alphabetically)
+* drag and drop reordering of tasks and lists
+
+## Audit Results
+
+[![competitor-performance-overview.png](https://i.postimg.cc/fTjVkZkt/competitor-performance-overview.png)](https://postimg.cc/Yh0ry56M)
+
+## Performance Metrics
+The Performance Metrics include 6 different metrics capturing some aspect of page load speed. The overall performance score is **29%**.
+<br><br>
+First Contentful Paint: **1.3 s**
+> measures how long it takes the browser to render the first piece of DOM content after a user navigates to your page.
+
+Time to Interactive: **7.2 s**
+> measures how long it takes a page to become fully interactive.
+
+Speed Index: **4.3 s**
+> measures how quickly content is visually displayed during page load.
+
+Total Blocking Time: **4,490 ms**
+> measures the total amount of time that a page is blocked from responding to user input, such as mouse clicks, screen taps, or keyboard presses.
+
+Largest Contentful Paint: **2.1 s**
+> measures when the largest content element in the viewport is rendered to the screen.
+
+Cumulative Layout Shift: **0.433**
+> measures the sum total of all individual layout shift scores for every unexpected layout shift that occurs during the entire lifespan of the page. A layout shift occurs any time a visible element changes its position from one rendered frame to the next.
+
+## Performance Concerns
+
+The main thread (where a browser processes user events and paints) is being kept busy for longer than 4 seconds by multiple tasks. For Example the Script Evaluation Loading Time alone exceeds the 4 second mark. This may lead to the web page not responding to user interactions, which negatively impacts the overall user experience.
+
+Use of Third-party code, such as the jQuery CDN, additionally significantly impacts the load performance, blocking the main thread for more than 4 ms.
+
+External scripts, such as page adds, are being dynamically injected via `document.write()`  which also delays the page load time by tens of seconds.
+
+A variety of images does not have an explicit width and height defined, which causes layout shifts (occurs any time a visible element changes its position from one rendered frame to the next) and thus negatively affects the Cumulative Layout Shift Metric.
+
+Multiple Javascript files, mainly external scripts, take a long time to execute. The external script `widgets.js` alone takes more than 5ms to be executed, evaluated, and parsed. The overall Javascript execution time is 7.9s, and significantly slows down the page performance.
+
+Multiple Static Assets, such as images, are not being cached at all,  which slows down the page load time on repeat visits.
