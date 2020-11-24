@@ -1,7 +1,7 @@
 ## Table of Contents
 [1. About The Project](https://github.com/julialeduc/Enhance-an-existing-project/wiki/1.-About-The-Project)
 <br>
-[2. How To Install Locally](https://github.com/julialeduc/Enhance-an-existing-project/wiki/How-To-Install-Locally)
+[2. How To Install Locally](https://github.com/julialeduc/Enhance-an-existing-project/wiki/2.-How-To-Install)
 <br>
 [3. How It Works Technically](https://github.com/julialeduc/Enhance-an-existing-project/wiki/How-It-Works-Technically)
 <br>
