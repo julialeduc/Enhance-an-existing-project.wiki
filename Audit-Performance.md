@@ -160,5 +160,23 @@ The overall performance score is 85%.
 * Consider using HTTP/2 over HTTP/1.1.
 
 
-# Comparison 
+# Comparison of both Audit Reports
 
+## Loading Performance
+
+|                            | to-do list app | todolistme app |
+|----------------------------|:--------------:|:--------------:|
+| Page Loading Time          |     1.74 s     |     9.42 s     |
+| DOM Content Loaded Time    |     1.56 s     |     2.14 s     |
+| Number Of Requests Sent    |       12       |       92       |
+| Amount of Data Transferred |     16.1 KB    |     120 KB     |
+| Total Memory Usage         |     9.98 MB    |    44.48 MB    |
+
+## User Interactions
+
+|                    | to-do list app |        todolistme app       |
+|--------------------|:--------------:|:---------------------------:|
+| Adding a task      |     0.102 s    |           0.985 s           |
+| Deleting a task    |     0.100 s    |           1.204 s           |
+| Toggling a task    |     0.120 s    |           1.153 s           |
+| Toggling all tasks |     0.118 s    | functionality not available |
