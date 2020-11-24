@@ -38,6 +38,21 @@ Largest Contentful Paint: **2.1 s**
 Cumulative Layout Shift: **0.433**
 > measures the sum total of all individual layout shift scores for every unexpected layout shift that occurs during the entire lifespan of the page. A layout shift occurs any time a visible element changes its position from one rendered frame to the next.
 
+## Loading 
+* Page Loading Time - 11.63 s
+* DOM Content Loaded Time - 2.55 s
+* Number Of Requests Sent - 90
+* Amount of Data Transferred - 124 KB
+
+## User Interactions
+#### Adding a task: 5881 ms
+[![competitor-addtask.png](https://i.postimg.cc/J0wgpxGs/competitor-addtask.png)](https://postimg.cc/Pp42xmbH)
+
+#### Deleting a task: 2418 ms
+[![competitior-deletetask.png](https://i.postimg.cc/y8SRHTd1/competitior-deletetask.png)](https://postimg.cc/mPBk3CCJ)
+
+#### Changing a task to completed: 2540 ms
+[![competitor-taskcompleted.png](https://i.postimg.cc/xjhT2Vbm/competitor-taskcompleted.png)](https://postimg.cc/vD7drjh8)
 ## Performance Concerns
 
 The main thread (where a browser processes user events and paints) is being kept busy for longer than 4 seconds by multiple tasks. For Example the Script Evaluation Loading Time alone exceeds the 4 second mark. This may lead to the web page not responding to user interactions, which negatively impacts the overall user experience.
@@ -70,3 +85,6 @@ Consider enabling HTTPS and using HTTP/2 over HTTP/1.1.
 Consider resolving all Browser problems logged to the console.
 
 Consider enabling HTTP caching to speed up the page load time on repeat visits.
+
+# [To-do List App](https://keen-kilby-978c4a.netlify.app/) - Audit Report
+
