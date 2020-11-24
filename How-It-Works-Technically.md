@@ -201,7 +201,7 @@ Takes a model and view and acts as the controller between them.
   * ####  <ins> _updateFilterState </ins>
     Simply updates the filter nav's selected states
 
-
+<br><br>
 
 ### store.js
 The Model is hooked up with the **Store function** contained in the `store.js` file, which creates a new client side storage object.
@@ -263,17 +263,17 @@ The `helpers.js` file declares a set of **global recurring helper functions for 
 * Functions:
 
   * #### <ins> window.qs </ins>
-  Get element by CSS selector 
+    Get element by CSS selector 
 
   * #### <ins> window.qsa </ins>
-  Get elements by CSS selector
+    Get elements by CSS selector
 
   * #### <ins> window.$on </ins>
-  addEventListener wrapper
+    addEventListener wrapper
 
   * #### <ins> window.$delegate </ins>
-  Attach a handler to event for all elements that match the selector, now or in the future, based on a root element
+    Attach a handler to event for all elements that match the selector, now or in the future, based on a root element
 
   * #### <ins> window.$parent </ins>
-  Find the element's parent with the given tag name: `$parent(qs('a'), 'div');`
+    Find the element's parent with the given tag name: `$parent(qs('a'), 'div');`
                                                    
