@@ -47,14 +47,16 @@ The Performance Metrics include 6 different metrics capturing some aspect of pag
 [![competitor-loading.png](https://i.postimg.cc/bwWBY8j7/competitor-loading.png)](https://postimg.cc/NK84b3FD)
 
 ## User Interactions
-#### Adding a task: 5881 ms
-[![competitor-addtask.png](https://i.postimg.cc/J0wgpxGs/competitor-addtask.png)](https://postimg.cc/Pp42xmbH)
+#### Adding a task: 0.985 s
+[![competitor-addtask.png](https://i.postimg.cc/9QGzBdBz/competitor-addtask.png)](https://postimg.cc/MnpW6jN8)
 
-#### Deleting a task: 2418 ms
-[![competitior-deletetask.png](https://i.postimg.cc/y8SRHTd1/competitior-deletetask.png)](https://postimg.cc/mPBk3CCJ)
+#### Deleting a task: 1.204 s
+[![competitor-Deletetask.png](https://i.postimg.cc/ZqNkNHPD/competitor-Deletetask.png)](https://postimg.cc/rdqYXSPS)
 
-#### Changing a task to completed: 2540 ms
-[![competitor-taskcompleted.png](https://i.postimg.cc/xjhT2Vbm/competitor-taskcompleted.png)](https://postimg.cc/vD7drjh8)
+#### Toggling a task: 1.153 s
+[![competitor-toggletask.png](https://i.postimg.cc/j5T17bSL/competitor-toggletask.png)](https://postimg.cc/94xb6sTh)
+
+
 ## Performance Concerns
 
 * The main thread (where a browser processes user events and paints) is being kept busy for longer than 4 seconds by multiple tasks. For Example the Script Evaluation Loading Time alone exceeds the 4 second mark. This may lead to the web page not responding to user interactions, which negatively impacts the overall user experience.
@@ -119,3 +121,15 @@ The overall performance score is 85%.
 [![todo-loading.png](https://i.postimg.cc/DwZgbNg7/todo-loading.png)](https://postimg.cc/HVq5qBRN)
 
 ## User Interactions
+
+#### Adding a Task: 0.102 s
+[![todo-addtask.png](https://i.postimg.cc/cCKVBcwz/todo-addtask.png)](https://postimg.cc/zHrtJKdw)
+
+#### Deleting a task: 0.100 s
+[![todo-deletetask.png](https://i.postimg.cc/XJZbs30x/todo-deletetask.png)](https://postimg.cc/qhdS7PqC)
+
+#### Toggling a task: 0.120 s
+[![todo-toggletask.png](https://i.postimg.cc/qvjH0gJj/todo-toggletask.png)](https://postimg.cc/bZDB9y2t)
+
+#### Toggling all tasks: 0.118 s
+[![todo-toggleall.png](https://i.postimg.cc/gjqBDBrN/todo-toggleall.png)](https://postimg.cc/y3xP6jmZ)
