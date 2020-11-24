@@ -51,3 +51,12 @@ A variety of images does not have an explicit width and height defined, which ca
 Multiple Javascript files, mainly external scripts, take a long time to execute. The external script `widgets.js` alone takes more than 5ms to be executed, evaluated, and parsed. The overall Javascript execution time is 7.9s, and significantly slows down the page performance.
 
 Multiple Static Assets, such as images, are not being cached at all,  which slows down the page load time on repeat visits.
+
+## Opportunities
+
+Consider removing Third Party Code if it doesn't add clear value to the site.
+Consider self-hosting the script if the third-party server is slow. Move critical code to an inline script and load non-critical code (Third Party Code) using the async or defer attribute to avoid document parsing being blocked.
+
+Consider removing all uses of document.write() in the code and try using asynchronous loading instead.
+
+Consider including width and height size attributes on all images. Alternatively, reserve the required space with CSS aspect ratio boxes. This approach ensures that the browser can allocate the correct amount of space in the document while the image is loading.
