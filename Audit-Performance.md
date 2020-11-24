@@ -65,6 +65,7 @@ The Performance Metrics include 6 different metrics capturing some aspect of pag
 [![competitor-memory.png](https://i.postimg.cc/ZYs1f0YS/competitor-memory.png)](https://postimg.cc/Yjgn0rmn)
 
 ## Performance Concerns
+* The performance of the site is problematic regarding the  loading time of **9.42** seconds. The RAIL Model, a user-Centric Model for performance, specifies that the interactive content’s loading time should be less than 5 seconds.
 
 * The main thread (where a browser processes user events and paints) is being kept busy for longer than 4 seconds by multiple tasks. For Example the Script Evaluation Loading Time alone exceeds the 4 second mark. This may lead to the web page not responding to user interactions, which negatively impacts the overall user experience.
 
@@ -149,3 +150,17 @@ The overall performance score is 85%.
 [![todo-memory.png](https://i.postimg.cc/3xZR0g7h/todo-memory.png)](https://postimg.cc/bZs8KSsV)
 
 ## Performance Concerns
+
+* The performance of the site is solid regarding the loading time of **1.74** seconds. The RAIL Model, a user-Centric Model for performance, specifies that the interactive content’s loading time should be less than 5 seconds.
+
+* 10 Critical Chaining requests (series of dependent network requests important for page rendering) were found, delaying the page load by 940 ms.
+
+* Some JavaScript and CSS files are not minified.
+
+## Opportunities
+
+* Consider minimizing the number of critical resources: eliminate them, defer their download, mark them as async, and so on.
+
+* Consider minifiying all Javascript and CSS files.
+
+* Consider using HTTP/2 over HTTP/1.1.
