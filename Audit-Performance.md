@@ -60,3 +60,5 @@ Consider self-hosting the script if the third-party server is slow. Move critica
 Consider removing all uses of document.write() in the code and try using asynchronous loading instead.
 
 Consider including width and height size attributes on all images. Alternatively, reserve the required space with CSS aspect ratio boxes. This approach ensures that the browser can allocate the correct amount of space in the document while the image is loading.
+
+Consider minifying all JavaScript/jQuery files in order to reduce JavaScript execution time.
