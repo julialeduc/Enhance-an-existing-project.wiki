@@ -115,82 +115,80 @@ Creates a new model instance and hooks up the storage.
       ```javascript
       @param {function} callback //The callback to fire when the storage is wiped.
       ```
-***
 
 ### view.js
 > Methods:
 
-***
 
-## controller.js
+### controller.js
 Takes a model and view and acts as the controller between them.
 
-### setView 
-* Loads and initialises the view
-#### Parameters:
-```javascript
-@param {String} '' | 'active' | 'completed'
-```
-### showAll
-* An event to fire on load. Will get all items and display them in the to-do list.
-#### Parameters:
-```javascript
+* Methods:
+  * #### <ins> setView </ins>
+    Loads and initialises the view
+    * ##### Parameters:
+      ```javascript
+      @param {String} '' | 'active' | 'completed'
+      ```
 
-```
-### showActive
-* Renders all active tasks
+  * #### <ins> showAll </ins>
+    An event to fire on load. Will get all items and display them in the to-do list.
 
-### showCompleted
-* Renders all completed tasks
+  * #### <ins> showActive </ins>
+    Renders all active tasks
 
-### addItem
-* An event to fire whenever you want to add an item. Simply pass in the event object and it'll handle the DOM insertion and saving of the new item.
+  * #### <ins> showCompleted </ins>
+    Renders all completed tasks
 
-### editItem
-* Triggers the item editing mode.
+  * #### <ins> addItem </ins>
+    An event to fire whenever you want to add an item. Simply pass in the event object and it'll handle the DOM insertion and saving of the 
+    new item.
 
-### editItemSave
-* Finishes the item editing mode successfully.
+  * #### <ins> editItem </ins>
+    Triggers the item editing mode.
 
-### editItemCancel
-* Cancels the item editing mode.
+  * #### <ins> editItemSave </ins>
+    Finishes the item editing mode successfully.
 
-### removeItem
-* By giving it an ID it'll find the DOM element matching that ID, remove it from the DOM and also remove it from storage.
-#### Parameters:
-```javascript
-@param {Number} id //The ID of the item to remove from the DOM and
-```
-### removeCompletedItems 
-* Will remove all completed items from the DOM and storage.
+  * #### <ins> editItemCancel </ins>
+    Cancels the item editing mode.
 
-### toggleComplete
-* Give it an ID of a model and a checkbox and it will update the item in storage based on the checkbox's state.
-#### Parameters:
-```javascript
-@param {Number} id //The ID of the element to complete or uncomplete.
-```
-```javascript
-@param {Object} checkbox //The checkbox to check the state of complete or not.
-```
-```javascript
-@param {boolean|undefined} silent //Prevent re-filtering the todo items
-```
+  * #### <ins> removeItem </ins>
+    By giving it an ID it'll find the DOM element matching that ID, remove it from the DOM and also remove it from storage.
+    * ##### Parameters:
+      ```javascript
+      @param {Number} id //The ID of the item to remove from the DOM and
+      ```
+  * #### <ins> removeCompletedItems </ins>
+    Will remove all completed items from the DOM and storage.
 
-### toggleAll 
-* Will toggle ALL checkboxes' on/off state and completeness of models. Just pass in the event object.
+  * #### toggleComplete
+    Give it an ID of a model and a checkbox and it will update the item in storage based on the checkbox's state.
+    * ##### Parameters:
+      ```javascript
+      @param {Number} id //The ID of the element to complete or uncomplete.
+      ```
+      ```javascript
+      @param {Object} checkbox //The checkbox to check the state of complete or not.
+      ```
+      ```javascript
+      @param {boolean|undefined} silent //Prevent re-filtering the todo items
+      ```
 
-### _updateCount
-* Updates the pieces of the page which change depending on the remaining number of todos.
+  * #### <ins> toggleAll </ins>
+    Will toggle ALL checkboxes' on/off state and completeness of models. Just pass in the event object.
 
-### _filter
-* Re-filters the todo items, based on the active route.
-#### Parameters:
-```javascript
-@param {boolean|undefined} force  //forces a re-painting of todo items.
-```
-### _updateFilterState
-* Simply updates the filter nav's selected states
+  * #### <ins> _updateCount </ins>
+    Updates the pieces of the page which change depending on the remaining number of todos.
+
+  * #### <ins> _filter </ins>
+    Re-filters the todo items, based on the active route.
+    * ##### Parameters:
+      ```javascript
+      @param {boolean|undefined} force  //forces a re-painting of todo items.
+      ```
+  * ####  <ins> _updateFilterState </ins>
+    Simply updates the filter nav's selected states
 
 
 
