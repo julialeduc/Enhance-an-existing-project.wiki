@@ -48,9 +48,6 @@ The Performance Metrics include 6 different metrics capturing some aspect of pag
 
 ## User Interactions
 
-#### Page Load: 2.072 s
-[![competitor-pageload.png](https://i.postimg.cc/x88SFzNw/competitor-pageload.png)](https://postimg.cc/bD7MZdTg)
-
 #### Adding a task: 0.985 s
 [![competitor-addtask.png](https://i.postimg.cc/9QGzBdBz/competitor-addtask.png)](https://postimg.cc/MnpW6jN8)
 
@@ -130,9 +127,6 @@ The overall performance score is 85%.
 
 ## User Interactions
 
-#### Page Load: 0.386 s
-[![todo-pageload.png](https://i.postimg.cc/Dzh33Dbd/todo-pageload.png)](https://postimg.cc/QFfypfmH)
-
 #### Adding a Task: 0.102 s
 [![todo-addtask.png](https://i.postimg.cc/cCKVBcwz/todo-addtask.png)](https://postimg.cc/zHrtJKdw)
 
@@ -164,3 +158,7 @@ The overall performance score is 85%.
 * Consider minifiying all Javascript and CSS files.
 
 * Consider using HTTP/2 over HTTP/1.1.
+
+
+# Comparison 
+
