@@ -7,7 +7,7 @@
 <br>
 [4. Bugs That Were Fixed](https://github.com/julialeduc/Enhance-an-existing-project/wiki/4.-Bugs-That-Were-Fixed)
 <br>
-[5. Adding Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/Adding-Tests)
+[5. Adding Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/5.-Adding-Tests)
 <br>
 [6. How To Run Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/How-To-Run-Tests)
 <br>
