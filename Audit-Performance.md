@@ -180,3 +180,17 @@ The overall performance score is 85%.
 | Deleting a task    |     0.100 s    |           1.204 s           |
 | Toggling a task    |     0.120 s    |           1.153 s           |
 | Toggling all tasks |     0.118 s    | functionality not available |
+
+## Performance Metrics
+
+|                          | to-do list app | todolistme app |
+|:------------------------:|:--------------:|:--------------:|
+|  First Contentful Paint  |      1.5 s     |      1.3 s     |
+|    Time to Interactive   |      1.5 s     |      7.2 s     |
+|        Speed Index       |      1.7 s     |      4.3 s     |
+|    Total Blocking Time   |      0 ms      |    4,490 ms    |
+| Largest Contentful Paint |      1.5 s     |      2.1 s     |
+|  Cumulative Layout Shift |      0.015     |      0.433     |
+
+## Advantages 
+
