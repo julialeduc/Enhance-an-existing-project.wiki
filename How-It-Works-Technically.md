@@ -199,52 +199,52 @@ The Model is hooked up with the **Store function** contained in the `store.js` f
   * #### <ins> find </ins>
     Finds items based on a query given as a JS object
     * ##### Parameters:
-    ```javascript
-    @param {Object} query  //The query to match against (i.e. {foo: 'bar'})
-    ```
-    ```javascript
-    @param {function} callback  //The callback to fire when the query has completed running
-    ```
+      ```javascript
+      @param {Object} query  //The query to match against (i.e. {foo: 'bar'})
+      ```
+      ```javascript
+      @param {function} callback  //The callback to fire when the query has completed running
+      ```
   * #### <ins> findAll </ins>
     Will retrieve all data from the collection
     * ##### Parameters:
-    ```javascript
-    @param {function} callback  //The callback to fire upon retrieving data
-    ```
+      ```javascript
+      @param {function} callback  //The callback to fire upon retrieving data
+      ```
   * #### <ins> generateId </ins>
     Will generate a random id and make sure that it is unique
     * ##### Parameters:
-    ```javascript
-    @param {Array} todos  //The array of existing to do items to check that newly generated id's for new items are unique from existing ones
-    ```
+      ```javascript
+      @param {Array} todos  //The array of existing to do items to check that newly generated id's for new items are unique from existing ones
+      ```
   * #### <ins> save </ins>
     Will save the given data to the DB. If no item exists it will create a new item, otherwise it'll simply update an existing item's 
     properties
     * ##### Parameters:
-    ```javascript
-    @param {Object} updateData The data to save back into the DB
-    ```
-    ```javascript
-    @param {function} callback The callback to fire after saving
-    ```
-    ```javascript
-    @param {Number} id An optional param to enter an ID of an item to update
-    ```
+      ```javascript
+      @param {Object} updateData The data to save back into the DB
+      ```
+      ```javascript
+      @param {function} callback The callback to fire after saving
+      ```
+      ```javascript
+      @param {Number} id An optional param to enter an ID of an item to update
+      ```
   * #### <ins> remove </ins>
     Will remove an item from the Store based on its ID 
     * ##### Parameters:
-    ```javascript
-    @param {Number} id //The ID of the item you want to remove
-    ```
-    ```javascript
-    @param {function} callback The callback to fire after saving
-    ```
+      ```javascript
+      @param {Number} id //The ID of the item you want to remove
+      ```
+      ```javascript
+      @param {function} callback The callback to fire after saving
+      ```
   * #### <ins> drop </ins>
     Will drop all storage and start fresh
     * ##### Parameters:
-    ```javascript
-    @param {function} callback The callback to fire after dropping the data
-    ```
+      ```javascript
+      @param {function} callback The callback to fire after dropping the data
+      ```
 ### Helper
 The `helpers.js` file declares a set of **global recurring helper functions for DOM elements**, such as `$qsa` for selecting elements.
 > Functions:
