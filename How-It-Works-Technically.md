@@ -1,4 +1,4 @@
-## MVC-Model
+# MVC-Model
 The To-Do List App is organized according to the MVC (= Model, View, Controller) architecture. It is a design pattern with the goal of splitting an application into specific sections that all have their own purpose and therefore separating the logic of the code into three distinct parts.
 ### Model
 The model is responsible for managing the data of the application and therefore interacts with the database in order to validate, save, update or delete data. It receives user input from the controller. 
@@ -9,11 +9,13 @@ The View carries the presentation logic and is concerned with how to present the
 ### Controller
 The Controller responds to user input and handles the request flow. It is the middleman between the Model and the View, meaning that it performs interactions on them. 
 > The Controller never has to worry about how to handle the data that it receives and sends. It only needs to tell the model what to do and what to respond based on what the model returns.
+<br><br>
 ### The Cycle
 The MVC pattern runs in a cycle. The user interacts with the components of the View that are available to him. This triggers the creation of events that are sent to the controller. The controller receives this user input, optionally validates it and then passes the input to the model. The Model will then handle the data logic of this request and send its response(data) back to the Controller. The Controller then needs to interact with the View in order to render the data to the user. The View will send its final presentation back to the Controller. The Controller will then handle sending the presentation from the View back to the user.
-
+<br><br>
 [![MVC-model.png](https://i.postimg.cc/yd327MMj/MVC-model.png)](https://postimg.cc/JDmpq24H)
-### Advantage
+<br><br>
+### Advantages
 The MVC-Model has several advantages. Since the presentation of the data and the logic of data are completely separated, it makes:
 * the development of the application become faster.
 * it easier for multiple developers to collaborate and work together.
@@ -22,7 +24,7 @@ The MVC-Model has several advantages. Since the presentation of the data and the
 
 ***
 
-## To-List App's MVC Architecture
+# To-List App's MVC Architecture
 ### Model
 In the To-Do List application, the **Model function**, contained in the `model.js` file, represents the **Model of the application**. It is responsible for managing the data of the application and receives user input from the Controller. It is responsible for all methods that manage the data(CRUD = creating, reading, updating and deleting tasks. It uses local storage to save the tasks.
 ### View
@@ -31,34 +33,33 @@ The **View function** that is contained in the `view.js` file represents the **V
 The **Controller function**, contained in the `controller.js` file defines all user action listeners and acts as the **middleman** connecting View interactions with Model operations. It *handles all events** that occur on the page and **gives instructions** to the model and view to update the presentation of the page.
 
 ***
-# HTML
-## index.html
+# Program specification
+## HTML
+### index.html
 Is the To-do List application entry point.
 
 ***
 
-# CSS
-## index.css
+## CSS
+### index.css
 Defines the CSS styles for the To-do List application.
-## base.css
+### base.css
 Defines common CSS styles.
 
 ***
 
-# Javascript
-## app.js
+## Javascript
+### app.js
 Sets up a brand new To-do List.
 
-***
-
-## model.js
+### model.js
 Creates a new model instance and hooks up the storage.
 
-***
+* Methods:
 
-### create
-* Creates a new todo model.
-#### Parameters:
+* *  #### create
+Creates a new todo model.
+* * #### Parameters:
 ```javascript
 @param {String} [title] //The title of the task
 ```
