@@ -192,7 +192,7 @@ Takes a model and view and acts as the controller between them.
 
 
 
-### Store.js
+### store.js
 The Model is hooked up with the **Store function** contained in the `store.js` file, which creates a new client side storage object.
 
 * Methods:
@@ -245,11 +245,24 @@ The Model is hooked up with the **Store function** contained in the `store.js` f
       ```javascript
       @param {function} callback //The callback to fire after dropping the data
       ```
-### Helper
-The `helpers.js` file declares a set of **global recurring helper functions for DOM elements**, such as `$qsa` for selecting elements.
-> Functions:
 
-| Get element(s) by CSS selector 	| addEventListener wrapper 	| Attach a handler to event for all elements that match the selector 	| Find the element's parent with the given tag name 	| Allow for looping on nodes by chaining 	|
-|:------------------------------:	|:------------------------:	|:------------------------------------------------------------------:	|:-------------------------------------------------:	|:--------------------------------------:	|
-|     window.qs & window.qsa     	|        window.$on        	|                          window.$delegate                          	|                   window.$parent                  	|       NodeList.prototype.forEach       	|
-|                                	|                          	|                                                                    	|                                                   	|                                        	|                                               	|                                        	|
+### helpers.js
+The `helpers.js` file declares a set of **global recurring helper functions for DOM elements**, such as `$qsa` for selecting elements.
+
+* Functions:
+
+  * #### <ins> window.qs </ins>
+  Get element by CSS selector 
+
+  * #### <ins> window.qsa </ins>
+  Get elements by CSS selector
+
+  * #### <ins> window.$on </ins>
+  addEventListener wrapper
+
+  * #### <ins> window.$delegate </ins>
+  Attach a handler to event for all elements that match the selector, now or in the future, based on a root element
+
+  * #### <ins> window.$parent </ins>
+  Find the element's parent with the given tag name: `$parent(qs('a'), 'div');`
+                                                   
