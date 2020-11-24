@@ -19,30 +19,32 @@ todolistme.net is hardly comparable to our to-do list application, since the sco
 
 ## Performance Metrics
 The Performance Metrics include 6 different metrics capturing some aspect of page load speed. The overall performance score is **29%**.
-<br><br>
-First Contentful Paint: **1.3 s**
+
+* #### First Contentful Paint: **1.3 s**
 > measures how long it takes the browser to render the first piece of DOM content after a user navigates to your page.
 
-Time to Interactive: **7.2 s**
+* #### Time to Interactive: **7.2 s**
 > measures how long it takes a page to become fully interactive.
 
-Speed Index: **4.3 s**
+* #### Speed Index: **4.3 s**
 > measures how quickly content is visually displayed during page load.
 
-Total Blocking Time: **4,490 ms**
+* #### Total Blocking Time: **4,490 ms**
 > measures the total amount of time that a page is blocked from responding to user input, such as mouse clicks, screen taps, or keyboard presses.
 
-Largest Contentful Paint: **2.1 s**
+* #### Largest Contentful Paint: **2.1 s**
 > measures when the largest content element in the viewport is rendered to the screen.
 
-Cumulative Layout Shift: **0.433**
+* #### Cumulative Layout Shift: **0.433**
 > measures the sum total of all individual layout shift scores for every unexpected layout shift that occurs during the entire lifespan of the page. A layout shift occurs any time a visible element changes its position from one rendered frame to the next.
 
 ## Loading 
-* Page Loading Time - 11.63 s
-* DOM Content Loaded Time - 2.55 s
-* Number Of Requests Sent - 90
-* Amount of Data Transferred - 124 KB
+* Page Loading Time - 9.42 s
+* DOM Content Loaded Time - 2.14 s
+* Number Of Requests Sent - 92
+* Amount of Data Transferred - 120 KB
+
+[![competitor-loading.png](https://i.postimg.cc/bwWBY8j7/competitor-loading.png)](https://postimg.cc/NK84b3FD)
 
 ## User Interactions
 #### Adding a task: 5881 ms
@@ -88,3 +90,31 @@ Consider enabling HTTP caching to speed up the page load time on repeat visits.
 
 # [To-do List App](https://keen-kilby-978c4a.netlify.app/) - Audit Report
 
+## Audit Results
+
+[![todo-performancescore.png](https://i.postimg.cc/zv8vH9T7/todo-performancescore.png)](https://postimg.cc/0MXPLXWK)
+
+## Performance Metrics
+The overall performance score is 85%.
+
+* #### First Contentful Paint: **1.5 s**
+
+* #### Time to Interactive: **1.5 s**
+
+* #### Speed Index: **1.7 s**
+
+* #### Total Blocking Time: **0 ms**
+
+* #### Largest Contentful Paint: **1.5 s**
+
+* #### Cumulative Layout Shift: **0.015**
+
+## Loading
+* Page Loading Time - 1.74 s
+* DOM Content Loaded Time - 1.56 s
+* Number Of Requests Sent - 12
+* Amount of Data Transferred - 16.1 KB
+
+[![todo-loading.png](https://i.postimg.cc/DwZgbNg7/todo-loading.png)](https://postimg.cc/HVq5qBRN)
+
+## User Interactions
