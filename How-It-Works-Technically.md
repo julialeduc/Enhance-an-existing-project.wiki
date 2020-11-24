@@ -201,7 +201,6 @@ Takes a model and view and acts as the controller between them.
   * ####  <ins> _updateFilterState </ins>
     Simply updates the filter nav's selected states
 
-<br><br>
 
 ### store.js
 The Model is hooked up with the **Store function** contained in the `store.js` file, which creates a new client side storage object.
