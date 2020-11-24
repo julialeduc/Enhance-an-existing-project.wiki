@@ -57,72 +57,64 @@ Creates a new model instance and hooks up the storage.
 
 * Methods:
 
-* *  #### create
-Creates a new todo model.
-* * #### Parameters:
-```javascript
-@param {String} [title] //The title of the task
-```
-```javascript
-@param {function} [callback] //The callback to fire after the model is created
-```
+  * #### <ins> create </ins>
+    Creates a new todo model.
+    * ##### Parameters:
+      ```javascript
+      @param {String} [title] //The title of the task
+      ```
+      ```javascript
+      @param {function} [callback] //The callback to fire after the model is created
+      ```
 
-***
 
-### read
-* Finds and returns a model in storage. If no query is given it'll simply return everything. If you pass in a string or number it'll look that up as the ID of the model to find. Lastly, you can pass it an object to match against.
-#### Parameters:
-```javascript
-@param {String|Number|Object} [query] //A query to match models against
-```
-```javascript
-@param {function} [callback] //The callback to fire after the model is found
-```
+  * #### <ins> read </ins>
+    Finds and returns a model in storage. If no query is given it'll simply return everything. If you pass in a string or number it'll look 
+    that up as the ID of the model to find. Lastly, you can pass it an object to match against.
+    * ##### Parameters:
+      ```javascript
+      @param {String|Number|Object} [query] //A query to match models against
+      ```
+      ```javascript
+      @param {function} [callback] //The callback to fire after the model is found
+      ```
 
-***
+  * #### <ins> update </ins>
+    Updates a model by giving it an ID, data to update, and a callback to fire when the update is complete.
+    * ##### Parameters:
+      ```javascript
+      @param {Number} id //The id of the model to update
+      ```
+      ```javascript
+      @param {Object} data //The properties to update and their new value
+      ```
+      ```javascript
+      @param {function} callback //The callback to fire when the update is complete.
+      ```
 
-### update
-* Updates a model by giving it an ID, data to update, and a callback to fire when the update is complete.
-#### Parameters:
-```javascript
-@param {Number} id //The id of the model to update
-```
-```javascript
-@param {Object} data //The properties to update and their new value
-```
-```javascript
-@param {function} callback //The callback to fire when the update is complete.
-```
+  * #### <ins> remove </ins>
+    Removes a model from storage
+    * ##### Parameters:
+      ```javascript
+      @param {Number} id //The ID of the model to remove
+      ```
+      ```javascript
+      @param {function} callback //The callback to fire when the removal is complete.
+      ```
 
-***
+  * #### <ins> removeAll </ins>
+    Will remove all data from storage.
+    * ##### Parameters:
+      ```javascript
+      @param {function} callback //The callback to fire when the storage is wiped.
+      ```
 
-### remove
-* Removes a model from storage
-#### Parameters:
-```javascript
-@param {Number} id //The ID of the model to remove
-```
-```javascript
-@param {function} callback //The callback to fire when the removal is complete.
-```
-
-***
-
-### removeAll
-* Will remove all data from storage.
-#### Parameters:
-```javascript
-@param {function} callback //The callback to fire when the storage is wiped.
-```
-
-***
-
-### getCount
-* Returns a count of all todos.
-#### Parameters:
-```javascript
-@param {function} callback //The callback to fire when the storage is wiped.
-```
+  * #### <ins> getCount </ins>
+    Returns a count of all todos.
+    * ##### Parameters:
+      ```javascript
+      @param {function} callback //The callback to fire when the storage is wiped.
+      ```
 ***
 
 ### view.js
