@@ -9,7 +9,7 @@
 <br> 
 [5. Test Cases](https://github.com/julialeduc/Enhance-an-existing-project/wiki/5.-Test-Cases)
 <br>
-[6. How To Run Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/6.-How-To-Run-Tests)
+[6. How to run Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/6.-How-to-run-Tests)
 <br>
 [7. Performance Audit](https://github.com/julialeduc/Enhance-an-existing-project/wiki/7.-Performance-Audit)
 
