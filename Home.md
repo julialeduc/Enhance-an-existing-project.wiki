@@ -12,6 +12,7 @@
 [6. How to run Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/6.-How-to-run-Tests)
 <br>
 [7. Performance Audit](https://github.com/julialeduc/Enhance-an-existing-project/wiki/7.-Performance-Audit)
-   * [To-do List App - Audit Report](hh)
-   * [todolistme.net - Audit Report](hhh)
-   * [Comparison of both reports](hhhh)
+    [To-do List App - Audit Report](https://github.com/julialeduc/Enhance-an-existing-project/wiki/7.-Performance-Audit#todolistmenet---audit- 
+     report)
+    [todolistme.net - Audit Report](hhh)
+    [Comparison of both Audit Reports](hhhh)
