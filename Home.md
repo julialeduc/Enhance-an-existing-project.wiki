@@ -1,16 +1,16 @@
 ## Table of Contents
-[1. About The Project](https://github.com/julialeduc/Enhance-an-existing-project/wiki/1.-About-The-Project)
+[1. Introduction](https://github.com/julialeduc/Enhance-an-existing-project/wiki/1.-Introduction)
 <br>
-[2. How To Install Locally](https://github.com/julialeduc/Enhance-an-existing-project/wiki/2.-How-To-Install)
+[2. Getting started](https://github.com/julialeduc/Enhance-an-existing-project/wiki/2.-Getting-started)
 <br>
-[3. How It Works Technically](https://github.com/julialeduc/Enhance-an-existing-project/wiki/3.-How-It-Works-Technically)
+[3. Technical Documentation](https://github.com/julialeduc/Enhance-an-existing-project/wiki/3.-Technical-Documentation)
 <br>
-[4. Bugs That Were Fixed](https://github.com/julialeduc/Enhance-an-existing-project/wiki/4.-Bugs-That-Were-Fixed)
-<br>
-[5. Adding Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/5.-Adding-Tests)
+[4. Bug Fixing](https://github.com/julialeduc/Enhance-an-existing-project/wiki/4.-Bug-Fixing)
+<br> 
+[5. Test Cases](https://github.com/julialeduc/Enhance-an-existing-project/wiki/5.-Test-Cases)
 <br>
 [6. How To Run Tests](https://github.com/julialeduc/Enhance-an-existing-project/wiki/6.-How-To-Run-Tests)
 <br>
-[7. Audit Performance](https://github.com/julialeduc/Enhance-an-existing-project/wiki/7.-Audit-Performance)
+[7. Performance Audit](https://github.com/julialeduc/Enhance-an-existing-project/wiki/7.-Performance-Audit)
 
 
